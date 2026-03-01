@@ -16,7 +16,7 @@
     "@angular/animations": "^13.0.2",
     "@angular/common": "~13.0.2",
     "@angular/compiler": "~13.0.2",
-    "@angular/core": "~13.0.2",
+    "@angular/core": "~19.2.19",
     "@angular/fire": "^6.1.5",
     "@angular/forms": "~13.0.2",
     "@angular/localize": "^13.0.2",
